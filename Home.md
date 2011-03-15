@@ -5,9 +5,7 @@ This public repository contains everything you need to integrate Augmented Reali
 
 PanicAR features OpenGL-driven rendering for maximal performance and comes with an array of template and standard assets to get your very own AR feature up and running in no time. The framework is highly customizable.
 
-![PanicAR Augmented Reality](http://stuff.azeitler.com/PanicAR/par_marker1.PNG)
-    
-![PanicAR Radar View](http://stuff.azeitler.com/PanicAR/par_radar.PNG)
+![PanicAR Augmented Reality](http://stuff.azeitler.com/PanicAR/par_marker1.PNG)    ![PanicAR Radar View](http://stuff.azeitler.com/PanicAR/par_radar.PNG)
 
 ## Features
 * Augment geo-locations by overlaying Markers (tags, labels, images) in a live camera feed
