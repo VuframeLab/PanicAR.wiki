@@ -8,8 +8,11 @@ This public repository contains everything you need to integrate Augmented Reali
 ## Manual
 ### 1. [[Integration in existing App]]
 
+### 2. [[Demo-Project: PanicARDemo.xcode]]
 
-## API Reference (will follow soon)
+### 3. [[Framework Overview]]
+
+## API Reference (coming follow soon)
 
 ## License
 PanicAR will soon be available for commercial licensing. If you are interested in licensing conditions contact us at [sales@dopanic.com](mailto:sales@dopanic.com).
