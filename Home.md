@@ -7,4 +7,7 @@ This public repository contains everything you need to integrate Augmented Reali
 
 ## Manual
 
+### 1. [[Integration in existing App]]
+
+
 ## API Reference (will follow soon)
