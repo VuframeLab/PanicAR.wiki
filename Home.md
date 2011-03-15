@@ -19,18 +19,12 @@ PanicAR features OpenGL-driven rendering for maximal performance and comes with 
 * complete set of template Assets (gfx, xib-files, etc.)
 * and most important: no dealing with any OpenGL or advanced Math
 
-
 ## Overview
-
 ## Manual
 ### 1. [[Integration in existing App]]
-
 ### 2. [[Demo-Project: PanicARDemo.xcode]]
-
 ### 3. [[Framework Overview]]
-
 ## API Reference (coming follow soon)
-
 ## License
 PanicAR will soon be available for commercial licensing. If you are interested in licensing conditions contact us at [sales@dopanic.com](mailto:sales@dopanic.com).
 
