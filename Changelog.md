@@ -1,0 +1,35 @@
+# Changelog
+
+
+## Panic AR Framework Changelog
+
+v1.01.07b
+* fix: setViewport bounds of main view
+* fix: localization of distance units
+* fix: camera view vanishes sometimes
+* change: ARVector and make it public
+* change: API for use with 3D objects in AR View
+
+v1.01.06b
+* fix: use lowercase representation of BundleID for validation of api key
+
+v1.01.05b
+* add: loading and resuming screen (enableLoadingView)
+* fix: viewport frame (setViewport called more than once)
+* add: enableMovieCapture
+
+v1.01.04b
+* fix: radar button visibility not correctly set (in showController)
+
+v1.01.03b
+* fix: radar positioning
+
+v1.01.02b
+* change: use NSAssert instead of C assert
+* fix: viewport resizing
+* add: update branding with viewport resizing
+
+v1.01.01b
+* add: Demo Version of Framework with Branding on Background and rendered Markers
+* change: DefaultLabel to DefaultMarker (terminology globally changed from "Label" to "Marker")
+* fix: window layout in non-modal mode
