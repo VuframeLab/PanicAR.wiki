@@ -5,7 +5,7 @@
 * [[What's PanicAR?]]
 * [[Changelog]]
 * [[Manual]]
-* [[API Reference]] (coming soon)
+* [API Reference](http://www.dopanic.com/ar/notes) (coming soon)
 * [[Licensing]]
 * [[Demo Limitations]]
 
