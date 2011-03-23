@@ -2,17 +2,13 @@
 
 ## Contents
 
-* What's PanicAR?
+* [[What's PanicAR?]]
 * [[Changelog]]
+* [[Manual]]
+* [[API Reference]] (coming soon)
+* [[Licensing]]
 
-
-
-## Manual
-### 1. [[Integration in existing App]]
-### 2. [[Demo-Project: PanicARDemo.xcode]]
-### 3. [[Framework Overview]]
-## API Reference (coming follow soon)
-## License
+## Licensing
 PanicAR will soon be available for commercial licensing. If you are interested in licensing conditions contact us at [sales@dopanic.com](mailto:sales@dopanic.com).
 
 ## Demo Limitations
