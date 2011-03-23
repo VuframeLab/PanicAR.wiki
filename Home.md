@@ -7,9 +7,8 @@
 * [[Manual]]
 * [[API Reference]] (coming soon)
 * [[Licensing]]
+* [[Demo Limitations]]
 
-## Licensing
-PanicAR will soon be available for commercial licensing. If you are interested in licensing conditions contact us at [sales@dopanic.com](mailto:sales@dopanic.com).
 
 ## Demo Limitations
 This public repository contains a fully-functional demo edition of the PanicAR Framework.
