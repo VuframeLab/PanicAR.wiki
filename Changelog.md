@@ -1,7 +1,10 @@
 # Changelog
 
-
 ## Panic AR Framework Changelog
+
+v1.01.08b
+* add: extensive handling of location manager errors (authorization, turned off/on)
+* add: callback to delegate for update of info label content
 
 **v1.01.07b**
 
