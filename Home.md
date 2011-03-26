@@ -8,5 +8,6 @@
 * [API Reference](http://www.dopanic.com/ar/notes) (coming soon)
 * [[Licensing]]
 * [[Demo Limitations]]
+* [[Troubleshooting]]
 
 
