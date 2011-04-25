@@ -1,5 +1,5 @@
 ### Recommended Deployment Target
-iOS 4.x
+iOS 4.x (the Demo project is designed to run on iOS 4.x)
 
 ### Minimum Deployment Target
 * 3.1.3 on iPhone
