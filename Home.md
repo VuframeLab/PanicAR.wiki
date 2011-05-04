@@ -6,7 +6,7 @@
 * [[Requirements]]
 * [[Changelog]]
 * [[Manual]]
-* [API Reference](http://www.dopanic.com/ar/notes) (coming soon)
+* [API Reference](http://documentation.dopanic.com/panicar/)
 * [[Licensing]]
 * [[Demo Limitations]]
 * [[Troubleshooting]]
