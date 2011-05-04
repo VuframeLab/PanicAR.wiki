@@ -14,6 +14,10 @@ Open and re-save any XIB files included in PanicAR.
 ### -[YourAppDelegate arDidChangeOrientation:radarOrientation:]: unrecognized selector sent to instance XY
 You forgot to implement the ARControllerDelegate in your App Delegate
 
+
+### +[ARController validateAPIKey:]: unrecognized selector sent to class
+Checkout the latest version of the Framework! This is a bug that was fixed in 1.03b
+
 ### Random Selectors not recognized at runtime
 Add "-ObjC" to "Other Linker Flags" in Build Settings.
 cf. http://developer.apple.com/library/mac/#qa/qa1490/
