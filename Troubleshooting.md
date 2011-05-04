@@ -4,20 +4,20 @@ This comprehensive database of known pitfalls will help you get your App up and 
 
 ## Compiling and Code Issues
 
-### Build Warning about un-assigned fields in Interface Builder File
+### 1. Build Warning about un-assigned fields in Interface Builder Files
 Open and re-save any XIB files included in PanicAR.
 
-### Build errors, e.g. "\<Cstddef\> no such file or directory" or "Expected ..."
+### 2. Build errors, e.g. "\<Cstddef\> no such file or directory" or "Expected ..."
 1. Make sure the framework is correctly included and found during the build process, if necessary add the Framework path to "Framework Search Paths" in either project settings or build target settings (make sure build target does not overwrite project settings)
 2. Make sure any file including (recursively) the PanicARLib has a .mm extension, only then will the compiler link to the C code parts of the PanicARLib.
 
-### -[YourAppDelegate arDidChangeOrientation:radarOrientation:]: unrecognized selector sent to instance XY
+### 3. -[YourAppDelegate arDidChangeOrientation:radarOrientation:]: unrecognized selector sent to instance XY
 You forgot to implement the ARControllerDelegate in your App Delegate
 
 
-### +[ARController validateAPIKey:]: unrecognized selector sent to class
+### 4. +[ARController validateAPIKey:]: unrecognized selector sent to class
 Checkout the latest version of the Framework! This is a bug that was fixed in 1.03b
 
-### Random Selectors not recognized at runtime
+### 5. Random Selectors not recognized at runtime
 Add "-ObjC" to "Other Linker Flags" in Build Settings.
 cf. http://developer.apple.com/library/mac/#qa/qa1490/
