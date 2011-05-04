@@ -1,3 +1,3 @@
 # Licensing
 
-PanicAR will soon be available for commercial licensing. If you are interested in licensing conditions contact us at [sales@dopanic.com](mailto:sales@dopanic.com).
+Visit our Product Page to purchase a license: [www.dopanic.com/ar](http://www.dopanic.com/ar)
