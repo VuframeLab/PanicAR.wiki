@@ -26,7 +26,9 @@ For performance reasons parts of the framework are written in C. In order to all
 Make sure to setup the following Parameters either in the XCode Project Settings or the configuration of the Build Target for your app:
 
 #### Other Linker Flags
--ObjC
+
+**-ObjC**
+
 _make sure Framework is correctly linked_
 
 #### Always Search User Paths
