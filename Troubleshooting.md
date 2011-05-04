@@ -11,6 +11,9 @@ Open and re-save any XIB files included in PanicAR.
 1. Make sure the framework is correctly included and found during the build process, if necessary add the Framework path to "Framework Search Paths" in either project settings or build target settings (make sure build target does not overwrite project settings)
 2. Make sure any file including (recursively) the PanicARLib has a .mm extension, only then will the compiler link to the C code parts of the PanicARLib.
 
-### Selector not recognized at runtime
+### -[YourAppDelegate arDidChangeOrientation:radarOrientation:]: unrecognized selector sent to instance XY
+You forgot to implement the ARControllerDelegate in your App Delegate
+
+### Random Selectors not recognized at runtime
 Add "-ObjC" to "Other Linker Flags" in Build Settings.
 cf. http://developer.apple.com/library/mac/#qa/qa1490/
