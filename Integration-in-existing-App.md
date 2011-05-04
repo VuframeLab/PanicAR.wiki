@@ -5,10 +5,12 @@ Drag and Drop the PanicARLib.framework from Finder to XCode (you may add it anyw
 
 ### Required Frameworks
 Add the following frameworks:
+
 * CoreLocation
 * OpenGLES
 * QuartzCore
 * MobileCoreServices
+
 Make sure the UIKit, Foundation and CoreGraphics Frameworks are also added to the Project.
 
 ### Adding ARController.xib
