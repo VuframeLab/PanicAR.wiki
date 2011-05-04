@@ -1,10 +1,15 @@
 # Demo-Project: PanicAR Demo
 
 ### Adding the PanicAR Framework
-Drag and Drop the PanicARLib.framework (or PanicARLib_Demo.framework) from Finder to XCode (you may add it anywhere, but adding it to the Frameworks-Group is recommended).
+Drag and Drop the PanicARLib.framework from Finder to XCode (you may add it anywhere, but adding it to the Frameworks-Group is recommended).
 
 ### Required Frameworks
-Add the CoreLocation, OpenGLES, and QuartzCore Frameworks. Make sure the UIKit, Foundation and CoreGraphics Frameworks are also added to the Project.
+Add the following frameworks:
+* CoreLocation
+* OpenGLES
+* QuartzCore
+* MobileCoreServices
+Make sure the UIKit, Foundation and CoreGraphics Frameworks are also added to the Project.
 
 ### Adding ARController.xib
 There is a template of a fully setup ARController interface file. To get things going fast, just drag the file from Finder to Xcode. This file may not be renamed, the AR Controller will always be initialized from the ARController.xib.
