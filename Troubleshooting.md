@@ -23,11 +23,15 @@ Add "-ObjC" to "Other Linker Flags" in Build Settings.
 cf. http://developer.apple.com/library/mac/#qa/qa1490/
 
 ### 6. MobileCoreServices.framework not found
+
 Symptom:
+
 `Undefined symbols for architecture armv6:
   "_kUTTypeImage", referenced from:
       -[ARController initWithNibName:bundle:] in PanicARLib(ARController.o)
   "_kUTTypeMovie", referenced from:
       -[ARController initWithNibName:bundle:] in PanicARLib(ARController.o)`
+
 Solution:
-add MobileCoreServices Framework
+
+Add the MobileCoreServices Framework
