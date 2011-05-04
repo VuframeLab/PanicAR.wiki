@@ -30,14 +30,21 @@ Make sure to setup the following Parameters either in the XCode Project Settings
 _make sure Framework is correctly linked_
 
 #### Always Search User Paths
-Yes
+
+**Yes**
+
 _search for stuff in folders specified by you_
 
 #### Framework Search Paths
-"$(SRCROOT)"/**
+**"$(SRCROOT)"/****
+
 _folder to look for additional Frameworks (i.e. pAR)
+
 make sure to enable the recursive option (/**)_
 
+
 #### Other C Flags
--DDEBUG
+
+**-DDEBUG**
+
 _use this flag to globally enable the debug mode of the PanicAR Framework (which will generate additional console output)_
