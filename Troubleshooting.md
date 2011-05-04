@@ -7,7 +7,7 @@ This comprehensive database of known pitfalls will help you get your App up and 
 ### Build Warning about un-assigned fields in Interface Builder File
 Open and re-save any XIB files included in PanicAR.
 
-### Build errors
+### Build errors, e.g. "<Cstddef> no such file or directory" or "Expected ..."
 1. Make sure the framework is correctly included and found during the build process, if necessary add the Framework path to "Framework Search Paths" in either project settings or build target settings (make sure build target does not overwrite project settings)
 2. Make sure any file including (recursively) the PanicARLib has a .mm extension, only then will the compiler link to the C code parts of the PanicARLib.
 
