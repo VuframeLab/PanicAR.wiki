@@ -6,6 +6,11 @@
 
 [[Upgrade Guide]]
 
+* add: ARGeoObject, ARFreeObject, ARRadialObject, ARBillboard
+* add: ARMarker constructor to add location to marker
+* add: ARController:addObject, ARController:removeObject, ARController:addObjects, ARController:numberOfObjects, ARController:clearObjects
+* deprecated: ARController:addMarker, ARController:addMarkerAtLocation, ARController:removeMarker, ARController:addMarkers, ARController:numberOfMarkers, ARController:clearMarkers
+
 **v1.01.08b**
 
 * add: extensive handling of location manager errors (authorization, turned off/on)
