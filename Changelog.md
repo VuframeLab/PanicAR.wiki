@@ -4,7 +4,7 @@
 
 **v1.20**
 
-*v1.00 Migration Guide*
+[[UpgradeGuide]]
 
 **v1.01.08b**
 
