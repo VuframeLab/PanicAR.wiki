@@ -6,7 +6,8 @@
 
 [[Upgrade Guide]]
 
-* add: ARGeoObject, ARFreeObject, ARRadialObject, ARBillboard
+* add: fundamental performance and memory-footprint improvements
+* add: new Marker types: ARGeoObject, ARFreeObject, ARRadialObject, ARBillboard
 * add: ARMarker constructor to add location to marker
 * add: ARController:addObject, ARController:removeObject, ARController:addObjects, ARController:numberOfObjects, ARController:clearObjects
 * deprecated: ARController:addMarker, ARController:addMarkerAtLocation, ARController:removeMarker, ARController:addMarkers, ARController:numberOfMarkers, ARController:clearMarkers
