@@ -2,6 +2,10 @@
 
 ## Panic AR Framework Changelog
 
+**v1.20**
+
+*v1.00 Migration Guide*
+
 **v1.01.08b**
 
 * add: extensive handling of location manager errors (authorization, turned off/on)
