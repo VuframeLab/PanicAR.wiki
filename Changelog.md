@@ -2,7 +2,7 @@
 
 ## Panic AR Framework Changelog
 
-**v1.20**
+**v1.20 (coming soon)**
 
 [[Upgrade Guide]]
 
