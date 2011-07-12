@@ -5,7 +5,7 @@
 * [[What's PanicAR?]]
 * [[Requirements]]
 * [[Changelog]]
-* [[Manual]]
+* [[Manual]] step-by-step guide for new users
 * [[Best Practices]] get tips on how to tackle common yet tricky coding situations
 * [API Reference](http://documentation.dopanic.com/panicar/)
 * [[Licensing]]
