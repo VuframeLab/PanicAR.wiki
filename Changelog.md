@@ -2,6 +2,13 @@
 
 ## Panic AR Framework Changelog
 
+A note on the Changelog: we are working on serveral features at the same time:
+
+1. iOS 5 Support
+2. iPad 2 Support
+3. Sensor Improvements
+4. API Extensions: more AR Object Types, including 3D Objects, Billboards
+
 ### Development
 
 **1.20** (iPad 2 Support, **coming soon**)
@@ -15,8 +22,9 @@ add: ARGeoObject, 3D object/model located at a geolocation
 add: ARFreeObject, 3D object/model positioned freely in 3D space
 add: ARRadialObject, 3D object/model positioned based on a radius and offset-angle in 3D space
 
-**1.04** (iOS 5 compatible hotfix)
+**1.04** (iOS 5 compatible hotfix **coming soon**)
 
+fix: loading view freeze on iOS 5 devices
 move: ARMarker to ARObjects/ARMarker
 add: pre-requisites for marker archetypes
 add: ARObjectDelegate Protocol to identify AR objects
