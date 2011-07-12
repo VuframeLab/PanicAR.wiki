@@ -18,6 +18,8 @@ add: ARRadialObject, 3D object/model positioned based on a radius and offset-ang
 **1.04** (iOS 5 compatible hotfix)
 
 move: ARMarker to ARObjects/ARMarker
+add: pre-requisites for marker archetypes
+add: ARObjectDelegate Protocol to identify AR objects
 
 ### Released
 
