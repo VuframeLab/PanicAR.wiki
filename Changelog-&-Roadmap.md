@@ -1,13 +1,16 @@
-# Changelog
+# Changelog & Roadmap
+# Roadmap
 
-## Panic AR Framework Changelog
-
-A note on the Changelog: we are working on serveral features at the same time:
+We are working on serveral features at the same time:
 
 1. iOS 5 Support
 2. iPad 2 Support
 3. Sensor Improvements
 4. API Extensions: more AR Object Types, including 3D Objects, Billboards
+
+iOS 5 support will be ready in the next couple of days. Stay tuned.
+
+## Panic AR Framework Changelog
 
 ### Development
 
