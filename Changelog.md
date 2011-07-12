@@ -11,16 +11,16 @@ A note on the Changelog: we are working on serveral features at the same time:
 
 ### Development
 
-**1.20** (iPad 2 Support, **coming soon**)
-
-[[Upgrade Guide]]
-
-**1.10** (API Extensions, **coming soon**)
+**1.xx** (API Extensions, **coming soon**)
 
 add: several AR Object base types
 add: ARGeoObject, 3D object/model located at a geolocation
 add: ARFreeObject, 3D object/model positioned freely in 3D space
 add: ARRadialObject, 3D object/model positioned based on a radius and offset-angle in 3D space
+
+**1.xx** (iPad 2 Support, **coming soon**)
+
+[[Upgrade Guide]]
 
 **1.04** (iOS 5 compatible hotfix **coming soon**)
 
