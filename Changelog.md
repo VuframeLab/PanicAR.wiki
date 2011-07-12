@@ -2,6 +2,8 @@
 
 ## Panic AR Framework Changelog
 
+### Development
+
 **1.20** (iPad 2 Support, **coming soon**)
 
 [[Upgrade Guide]]
@@ -17,6 +19,7 @@ add: ARRadialObject, 3D object/model positioned based on a radius and offset-ang
 
 move: ARMarker to ARObjects/ARMarker
 
+### Released
 
 **1.03b**
 fix: validateAPIKey: unrecognized selector sent to class
