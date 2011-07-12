@@ -2,9 +2,24 @@
 
 ## Panic AR Framework Changelog
 
-**v1.20 (coming soon)**
-
+**1.20** (coming soon)
 [[Upgrade Guide]]
+add: several AR Object base types
+add: ARGeoObject, 3D object/model located at a geolocation
+add: ARFreeObject, 3D object/model positioned freely in 3D space
+add: ARRadialObject, 3D object/model positioned based on a radius and offset-angle in 3D space
+
+**1.04** (iOS 5 compatible)
+
+move: ARMarker to ARObjects/ARMarker
+
+
+**1.03b**
+fix: validateAPIKey: unrecognized selector sent to class
+fix: authorizationStatus is asked in 4.2 and later
+
+**1.02b**
+fix: exception thrown in simulator and crashes on pre-iOS-4.0 devices (cf. Issues)
 
 * add: fundamental performance and memory-footprint improvements
 * add: new Marker types: ARGeoObject, ARFreeObject, ARRadialObject, ARBillboard
