@@ -2,6 +2,10 @@
 
 ## News
 
+### 19-07-2011: public access to v1.05 (development branch)
+
+Adds access to the highly optimized release build of the framework for licensees.
+
 ### 18-07-2011: release of v1.04
 
 Includes hot-fix for iOS 5 (see issues). Updated documentation online.
