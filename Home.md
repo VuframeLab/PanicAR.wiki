@@ -6,6 +6,15 @@
 
 Includes hot-fix for iOS 5 (see issues). Updated documentation online.
 
+## Getting Stared
+
+1. Download or checkout the lastest revision of the Framework and Demo Project (i.e. this repository)
+2. Checkout the [[Requirements]], the [[Manual]]
+3. Read about the Limitations of the Demo Framework in [[Framework Versions & Demo Limitations]]
+4. Check in with the [[Best Practices]] section and the [Issue Tracker](http://github.com/doPanic/PanicAR/issues)
+5. [Purchase a License](http://dopanic.com/ar/)
+
+
 ## Contents
 
 * [[What's PanicAR?]]
