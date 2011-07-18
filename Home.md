@@ -1,5 +1,11 @@
 # PanicAR Framework
 
+## News
+
+### 18-07-2011: release of v1.04
+
+Includes hot-fix for iOS 5 (see issues). Updated documentation online.
+
 ## Contents
 
 * [[What's PanicAR?]]
