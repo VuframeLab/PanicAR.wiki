@@ -6,7 +6,7 @@
 
 Includes hot-fix for iOS 5 (see issues). Updated documentation online.
 
-## Getting Stared
+## Getting Started
 
 1. Download or checkout the lastest revision of the Framework and Demo Project (i.e. this repository)
 2. Open the Demo Project in XCode and build the Demo directly to your Device
