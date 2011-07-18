@@ -14,8 +14,8 @@ Includes hot-fix for iOS 5 (see issues). Updated documentation online.
 * [[Manual]] step-by-step guide for new users
 * [[Best Practices]] get tips on how to tackle common yet tricky coding situations
 * [API Reference](http://documentation.dopanic.com/panicar/)
-* [[Licensing]]
-* [[Demo Limitations]]
+* [[Licensing & Purchase]]
+* [[Framework Versions & Demo Limitations]]
 * [[Troubleshooting]]
 
 
