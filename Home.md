@@ -9,10 +9,11 @@ Includes hot-fix for iOS 5 (see issues). Updated documentation online.
 ## Getting Stared
 
 1. Download or checkout the lastest revision of the Framework and Demo Project (i.e. this repository)
-2. Checkout the [[Requirements]], the [[Manual]]
-3. Read about the Limitations of the Demo Framework in [[Framework Versions & Demo Limitations]]
-4. Check in with the [[Best Practices]] section and the [Issue Tracker](http://github.com/doPanic/PanicAR/issues)
-5. [Purchase a License](http://dopanic.com/ar/)
+2. Open the Demo Project in XCode and build the Demo directly to your Device
+3. Should you have any trouble with 2., then checkout the [[Requirements]] and the [[Manual]]
+4. Read about the Limitations of the Demo Framework in [[Framework Versions & Demo Limitations]]
+5. Check in with the [[Best Practices]] section and the [Issue Tracker](http://github.com/doPanic/PanicAR/issues)
+6. [Purchase a License](http://dopanic.com/ar/)
 
 
 ## Contents
