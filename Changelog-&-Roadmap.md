@@ -16,13 +16,10 @@ iOS 5 support will be ready in the next couple of days. Stay tuned.
 
 **1.xx** (API Extensions, **coming soon**)
 
-add: several AR Object base types
-
-add: ARGeoObject, 3D object/model located at a geolocation
-
-add: ARFreeObject, 3D object/model positioned freely in 3D space
-
-add: ARRadialObject, 3D object/model positioned based on a radius and offset-angle in 3D space
+* add: several AR Object base types
+* add: ARGeoObject, 3D object/model located at a geolocation
+* add: ARFreeObject, 3D object/model positioned freely in 3D space
+* add: ARRadialObject, 3D object/model positioned based on a radius and offset-angle in 3D space
 
 **1.xx** (iPad 2 Support, **coming soon**)
 
