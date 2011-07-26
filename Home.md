@@ -2,6 +2,8 @@
 
 ## News
 
+### 26-07-2011: new ARNotes version available on the App Store (no iOS 5 compatible)
+
 ### 19-07-2011: public access to v1.05 (development branch)
 
 Adds access to the highly optimized release build of the framework for licensees.
