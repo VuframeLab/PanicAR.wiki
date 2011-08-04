@@ -27,7 +27,12 @@ iOS 5 support will be ready in the next couple of days. Stay tuned.
 
 ### Released
 
-**1.04** (iOS 5 compatible hotfix)
+**1.05** (iOS 5 compatible hotfix)
+
+* fix: loading view freeze on iOS 5 devices
+* add: build target for highly optimized Release-Framework-Build (only for licensees, missing in public repository)
+
+**1.04** (beta of iOS 5 compatible hotfix)
 
 * fix: loading view freeze on iOS 5 devices
 * fix: enableLoadingView not supported in iOS 5
