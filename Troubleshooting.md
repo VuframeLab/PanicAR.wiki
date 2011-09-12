@@ -9,7 +9,10 @@ Open and re-save any XIB files included in PanicAR.
 
 ### 2. Build errors, e.g. "\<Cstddef\> no such file or directory" or "Expected ..."
 1. Make sure the framework is correctly included and found during the build process, if necessary add the Framework path to "Framework Search Paths" in either project settings or build target settings (make sure build target does not overwrite project settings)
-2. Make sure any file including (recursively) the PanicARLib has a .mm extension, only then will the compiler link to the C code parts of the PanicARLib.
+2. Force XCode to look for the Framework in the Paths you set forth by setting "Always Search User Paths" to "YES".
+3. Use recursive paths!
+4. Don't forget to set the "Other Linker Flags" to include "-ObjC"
+5. Make sure any file including (recursively) the PanicARLib has a .mm extension, only then will the compiler link to the C code parts of the PanicARLib.
 
 ### 3. -[YourAppDelegate arDidChangeOrientation:radarOrientation:]: unrecognized selector sent to instance XY
 You forgot to implement the ARControllerDelegate in your App Delegate
