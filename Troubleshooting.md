@@ -38,3 +38,7 @@ Symptom:
 Solution:
 
 Add the MobileCoreServices Framework
+
+### 7. OBJ Files not loading or not rendered correctly
+
+PanicAR needs OBJ files with a single object per file, the polygons of the object need to be triangulated, PanicAR supports only one UV map per object.
