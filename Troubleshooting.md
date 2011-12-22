@@ -43,11 +43,18 @@ Add the MobileCoreServices Framework
 
 File Export Guidelines:
 
-** PanicAR needs OBJ files with a single object per file, try to keep the name of the object simple
-** at this point only meshes with up to 10,000 vertices are supported
-** the polygons of the object need to be triangulated
-** PanicAR supports only one UV map per object
-** PanicAR will not load Material settings from the .mtl file belonging to the .obj file (you can use arPreRenderPass in newer revisions of the Framework to setup material effects)
-** make sure the OBJ file has been exported including normals
-*** how to make sure? add a material with an assigned texture to the mesh in the 3d software you are using, some 3d packages (e.g. Cinema 4D) won't export mesh normals if the object doesn't have a material
-*** how to check for normals? open the file in a text-editor (OBJ is text-based) and look for the lines starting with "f". if the lines look like this "f NUMBER/NUMBER/NUMBER NUMBER/NUMBER/NUMBER NUMBER/NUMBER/NUMBER" the normals are exported correctly; if the lines look like this "f NUMBER/NUMBER NUMBER/NUMBER NUMBER/NUMBER" the normals have not been exported correctly.
+- PanicAR needs OBJ files with a single object per file, try to keep the name of the object simple
+
+- at this point only meshes with up to 10,000 vertices are supported
+
+- the polygons of the object need to be triangulated
+
+- PanicAR supports only one UV map per object
+
+- PanicAR will not load Material settings from the .mtl file belonging to the .obj file (you can use arPreRenderPass in newer revisions of the Framework to setup material effects)
+
+- make sure the OBJ file has been exported including normals
+
+-- how to make sure? add a material with an assigned texture to the mesh in the 3d software you are using, some 3d packages (e.g. Cinema 4D) won't export mesh normals if the object doesn't have a material
+
+-- how to check for normals? open the file in a text-editor (OBJ is text-based) and look for the lines starting with "f". if the lines look like this "f NUMBER/NUMBER/NUMBER NUMBER/NUMBER/NUMBER NUMBER/NUMBER/NUMBER" the normals are exported correctly; if the lines look like this "f NUMBER/NUMBER NUMBER/NUMBER NUMBER/NUMBER" the normals have not been exported correctly.
