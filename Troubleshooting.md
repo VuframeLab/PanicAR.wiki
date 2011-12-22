@@ -63,3 +63,7 @@ File Export Guidelines:
   - open the file in a text-editor (OBJ is text-based) and look for the lines starting with "f"
   - if the lines look like this "f NUMBER/NUMBER/NUMBER NUMBER/NUMBER/NUMBER NUMBER/NUMBER/NUMBER" the normals are exported correctly
   - if the lines look like this "f NUMBER/NUMBER NUMBER/NUMBER NUMBER/NUMBER" the normals have not been exported correctly.
+
+- use the OBJ files included in the Framework repository for reference
+ - import the files into your 3D package and check if they are imported correctly and how the object in the file is setup
+ - export the file from your 3D package to a new file and compare the text source of both files for clues where your 3D package might export differently
