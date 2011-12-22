@@ -55,6 +55,6 @@ File Export Guidelines:
 
 - make sure the OBJ file has been exported including normals
 
--- how to make sure? add a material with an assigned texture to the mesh in the 3d software you are using, some 3d packages (e.g. Cinema 4D) won't export mesh normals if the object doesn't have a material
+ - how to make sure? add a material with an assigned texture to the mesh in the 3d software you are using, some 3d packages (e.g. Cinema 4D) won't export mesh normals if the object doesn't have a material
 
--- how to check for normals? open the file in a text-editor (OBJ is text-based) and look for the lines starting with "f". if the lines look like this "f NUMBER/NUMBER/NUMBER NUMBER/NUMBER/NUMBER NUMBER/NUMBER/NUMBER" the normals are exported correctly; if the lines look like this "f NUMBER/NUMBER NUMBER/NUMBER NUMBER/NUMBER" the normals have not been exported correctly.
+ - how to check for normals? open the file in a text-editor (OBJ is text-based) and look for the lines starting with "f". if the lines look like this "f NUMBER/NUMBER/NUMBER NUMBER/NUMBER/NUMBER NUMBER/NUMBER/NUMBER" the normals are exported correctly; if the lines look like this "f NUMBER/NUMBER NUMBER/NUMBER NUMBER/NUMBER" the normals have not been exported correctly.
