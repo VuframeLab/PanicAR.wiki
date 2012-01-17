@@ -87,7 +87,7 @@ get tips on how to tackle common yet tricky coding situations
 
 ## [[Current Revision]]
 
-[Old Revision](http://github.com/doPanic/PanicAR/wiki/Best-practices-(old,-pre-1.2-revision))
+[Old Revision](http://github.com/doPanic/PanicAR/wiki/Old-Revision-Best-Practices)
 
 ---
 
