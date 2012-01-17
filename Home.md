@@ -87,7 +87,7 @@ get tips on how to tackle common yet tricky coding situations
 
 ## [[Current Revision]]
 
-[[Old Revisions]]
+[Best-practices-(old,-pre-1.2-revision)]
 
 ---
 
