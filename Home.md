@@ -74,9 +74,10 @@ Check the [Changelog file](empty) in the repository.
 
 # Manual
 
+step-by-step guide for new users
+
 ## [[Integrate in existing App]] 
 
-step-by-step guide for new users
 
 ---
 
@@ -122,3 +123,5 @@ You are not allowed to submit any Apps to the App Store without obtaining an val
 # [[Troubleshooting]]
 
 Help with day-to-day questions or problems; workarounds, bug-fixes and FYIs;
+
+---
