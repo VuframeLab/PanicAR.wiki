@@ -100,16 +100,25 @@ Available at: [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar
 
 Visit our Product Page to purchase a license: [www.dopanic.com/ar](http://www.dopanic.com/ar)
 
-# Licensed Framework access
-
-Purchasing a license of the PanicAR Framework will get you access to the Release Build of the Framework. It's a highly optimized version of the Framework without logging and debugging functionality. Access can only be obtained through an GitHub account (the library is distributed via a private repository). GitHub is free, so it is no trouble at all to sign up.
-
 ---
 
-# [[Framework Versions & Demo Limitations]]
+# Framework Versions
+
+## Development Build
+
+This public repository contains a fully-functional copy of the **DEVELOPMENT BUILD** of the PanicAR Framework. The development build includes debug functionality and is not for use in production apps and for release on the App Store (see below).
+
+## Release Build
+
+The **RELEASE BUILD** of the framework is also included in the repository. The release build is highly optimized for production use and does not contain any debug functionality (whereas the development build does).
+
+## Demo Mode & API Key
+
+The PanicAR Framework requires an API-key to unlock all functionality. As long as **no valid API key** is provided during initialization, the demo version will display watermarks in the AR view and on POI Labels.
+You are not allowed to submit any Apps to the App Store without obtaining an valid API key before hand.
 
 ---
 
 # [[Troubleshooting]]
 
-
+Help with day-to-day questions or problems; workarounds, bug-fixes and FYIs;
