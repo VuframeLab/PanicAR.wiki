@@ -80,9 +80,13 @@ step-by-step guide for new users
 
 ---
 
-# [[Best Practices]] 
+# Best Practices
 
 get tips on how to tackle common yet tricky coding situations
+
+## [[Current Revision]]
+
+[[Old Revisions]]
 
 ---
 
