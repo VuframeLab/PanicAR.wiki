@@ -66,7 +66,9 @@
 
 ---
 
-# [[Changelog & Roadmap]]
+# Changelog
+
+Check the [Changelog file](empty) in the repository.
 
 ---
 
@@ -82,7 +84,9 @@ get tips on how to tackle common yet tricky coding situations
 
 ---
 
-# [API Reference](http://documentation.dopanic.com/panicar/)
+# [API Reference](http://docs.dopanic.com/panicar/)
+
+Available at: http://docs.dopanic.com/panicar/
 
 ---
 
