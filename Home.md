@@ -2,19 +2,23 @@
 
 ## News
 
-**January 20th, 2012: v1.20 beta-access** major update including tracking improvements and shift from OpenGL to UIKit. Check the Migration Guide to learn how to upgrade an App using a older revision of PanicAR.
+**January 20th, 2012** v1.20 beta-access:
+Major update including iPad support, tracking improvements and shift from OpenGL to UIKit. Check the Migration Guide to learn how to upgrade an App which previously used an older revision of PanicAR.
 
 **December 11th, 2011** early-adopter access to v1.20
 
 **November 21st, 2011** early-adopter access to v1.10
 
-**August 4th, 2011: v1.05 final and stable on master branch (iOS 5 compatible)** Includes hot-fix for iOS 5 (see issues). Updated documentation online.
+**August 4th, 2011** v1.05 final and stable on master branch (iOS 5 compatible):
+Includes hot-fix for iOS 5 (see issues). Updated documentation online.
 
-**July 26th, 2011: new ARNotes version available on the App Store (no iOS 5 compatible)**
+**July 26th, 2011** new ARNotes version available on the App Store (no iOS 5 compatible)
 
-**July 19th, 2011: public access to v1.05 (development branch)** Adds access to the highly optimized release build of the framework for licensees.
+**July 19th, 2011** public access to v1.05 (development branch):
+Adds access to the highly optimized release build of the framework for licensees.
 
-**July 18th, 2011: release of v1.04** Includes hot-fix for iOS 5 (see issues). Updated documentation online.
+**July 18th, 2011** release of v1.04:
+Includes hot-fix for iOS 5 (see issues). Updated documentation online.
 
 ---
 
