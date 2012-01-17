@@ -1,9 +1,9 @@
-## What's PanicAR?
-
-PanicAR is brings out-of-the-box geo-location-based Augmented Reality to your iOS apps.
-This public repository contains everything you need to integrate Augmented Reality functionality in your app – it will take you less than an hour (and you won't have to deal with OpenGL rendering or any advanced math).
-
-PanicAR features OpenGL-driven rendering for maximal performance and comes with an array of template and standard assets to get your very own AR feature up and running in no time. The framework is highly customizable and will save any developer at least a week worth of development time.
+* PanicAR is out-of-the-box location-based Augmented Reality for iOS!
+* This public repository contains everything you need to integrate Augmented Reality functionality in your app.
+* It will take you less than an hour (and you won't have to deal with any advanced math).
+* PanicAR features UIKit-driven AR objects for maximal performance and ease of use.
+* The Framework contains set of template and standard assets to get your very own AR features up and running in no time.
+* PanicAR is highly customizable and will save any developer at least a week worth of development time.
 
 ![PanicAR Augmented Reality](http://stuff.azeitler.com/PanicAR/par_marker1.PNG) - ![PanicAR Radar View](http://stuff.azeitler.com/PanicAR/par_radar.PNG)
 
@@ -18,5 +18,3 @@ PanicAR features OpenGL-driven rendering for maximal performance and comes with 
 * fast sorting, stacking and display of Markers
 * complete set of template Assets (gfx, xib-files, etc.)
 * and most important: no dealing with any OpenGL or advanced Math
-
-## Overview
