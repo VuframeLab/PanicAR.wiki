@@ -72,7 +72,9 @@ Check the [Changelog file](empty) in the repository.
 
 ---
 
-# [[Manual]] 
+# Manual
+
+## [[Integrate in existing App]] 
 
 step-by-step guide for new users
 
