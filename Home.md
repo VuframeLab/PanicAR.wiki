@@ -90,9 +90,9 @@ get tips on how to tackle common yet tricky coding situations
 
 ---
 
-# [API Reference](http://docs.dopanic.com/panicar/)
+# API Reference
 
-Available at: http://docs.dopanic.com/panicar/
+Available at: [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar/)
 
 ---
 
