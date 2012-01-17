@@ -19,7 +19,7 @@ Includes hot-fix for iOS 5 (see issues). Updated documentation online.
 
 ## Contents
 
-* [[What's PanicAR?]]
+* [[What's PanicAR?]] (Introduction & Features)
 * [[Getting Started]]
 * [[Requirements]]
 * [[Changelog & Roadmap]]
