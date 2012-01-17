@@ -12,6 +12,8 @@
 
 **18-07-2011: release of v1.04** Includes hot-fix for iOS 5 (see issues). Updated documentation online.
 
+---
+
 # What's PanicAR
 
 * PanicAR is out-of-the-box location-based Augmented Reality for iOS!
@@ -22,6 +24,8 @@
 * PanicAR is highly customizable and will save any developer at least a week worth of development time.
 
 ![PanicAR Augmented Reality](http://stuff.azeitler.com/PanicAR/par_marker1.PNG) - ![PanicAR Radar View](http://stuff.azeitler.com/PanicAR/par_radar.PNG)
+
+---
 
 # Features
 * Augment geo-locations by overlaying Markers (tags, labels, images) in a live camera feed
@@ -35,6 +39,8 @@
 * complete set of template Assets (gfx, xib-files, etc.)
 * and most important: no dealing with any OpenGL or advanced Math
 
+---
+
 # Requirements
 
 * Minimum: iOS 4.0
@@ -47,12 +53,38 @@
  * iPad 2
 
 # [[Getting Started]]
+
+---
+
 # [[Changelog & Roadmap]]
-# [[Manual]] step-by-step guide for new users
-# [[Best Practices]] get tips on how to tackle common yet tricky coding situations
+
+---
+
+# [[Manual]] 
+
+step-by-step guide for new users
+
+---
+
+# [[Best Practices]] 
+
+get tips on how to tackle common yet tricky coding situations
+
+---
+
 # [API Reference](http://documentation.dopanic.com/panicar/)
+
+---
+
+
 # [[Licensing & Purchase]]
+
+---
+
 # [[Framework Versions & Demo Limitations]]
+
+---
+
 # [[Troubleshooting]]
 
 
