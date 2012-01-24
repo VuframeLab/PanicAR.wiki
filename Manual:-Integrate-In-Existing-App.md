@@ -101,6 +101,17 @@ We do this in the `viewDidLoad`method of the ViewController:
 	PARPoiLabel* londonLabel = [[[PARPoiLabel alloc] initWithTitle:@"London" theDescription:@"United Kingdom" atLocation:londonLocation] autorelease];
     [[PARController sharedARController] addObject:londonLabel];
 
+![Step 7](http://docs.dopanic.com/tutorials/step7.png)
+
 ## Were Done!
+
+![Step 8](http://docs.dopanic.com/tutorials/step8.png)
+
+## Next Steps
+
+* Edit DefaultPoiLabel.xib to change the look of the POI label.
+* Add `[PARController deviceSupportsAR:YES]` to the AppDelegate somewhere before loading the ViewController to check if the Device the App is running on supports Augmented Realtiy.
+* Implement the ARControllerDelegate protocol in ViewController and set ViewController to be the PARControllers delegate.
+* Use the ARControllerDelegate methods to add touch interaction to markers.
 
 If you timed it we should hit the finish line in under an hour. Not bad, ay?
