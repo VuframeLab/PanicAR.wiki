@@ -19,7 +19,7 @@ The App is called NewPanicARApp – the Xcode Project is open. Now drag and drop
 
 Go to the Build Targets Build Phases Tab and open the Link Binary with Librarys section:
 
-![Step 1](http://docs.dopanic.com/tutorials/step2a.png)
+![Step 2](http://docs.dopanic.com/tutorials/step2a.png)
 
 No add the following frameworks:
 
@@ -32,11 +32,33 @@ Make sure the UIKit, Foundation and CoreGraphics Frameworks are also added to th
 
 It should look like this:
 
-![Step 1](http://docs.dopanic.com/tutorials/step2b.png)
+![Step 2](http://docs.dopanic.com/tutorials/step2b.png)
 
 ## 3. Adding PanicAR Assets
 
-Add the AR Assets folder by dragging it from Finder to XCode. The AR Assets include Default GFX, Marker Templates and 3D Meshs for Rendering.
+Add the AR Assets folder by dragging it from Finder to XCode. The AR Assets include Marker Templates and default graphics for the Radar View.
 
-## 4. Import Framework Header
+![Step 3](http://docs.dopanic.com/tutorials/step3a.png)
+
+**NOTE** Delete the Sources Group after you added the AR Assets folder – it contains the Photoshop source files for the PNG files. You don't need it in your app.
+
+## 4. Create PARViewController Subclass
+
+Change the Base Class of your ViewController to PARViewController.
+
+We do this in ViewController.h:
+
+* Add `#import <PanicARLib/PanicARLib.h>`.
+* Change the Base Class of `ViewController` to `PARViewController`.
+
+![Step 4](http://docs.dopanic.com/tutorials/step4a.png)
+
+**IMPORTANT** If you try to build the App now, you get a ** (or similar) error.
+
+![Step 4](http://docs.dopanic.com/tutorials/step4b.png)
+
+This is caused by the parts of the Framework which are written in native C code.
+In order for those parts to be linked correctly, we need to tell the compiler that our source files contain mixed-language source code.
+
+
 
