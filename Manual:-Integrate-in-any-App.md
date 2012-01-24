@@ -112,3 +112,11 @@ If you timed it we should hit the finish line in under an hour. Not bad, ey?
 * Add `[PARController deviceSupportsAR:YES]` to the AppDelegate somewhere before loading the ViewController to check if the Device the App is running on supports Augmented Realtiy.
 * Implement the ARControllerDelegate protocol in ViewController and set ViewController to be the PARControllers delegate.
 * Use the ARControllerDelegate methods to add touch interaction to markers.
+
+
+# Download
+
+Download the example project here:
+[Download Example Project](http://docs.dopanic.com/tutorials/NewPanicARApp_2012-01-24.zip)
+
+**does not include framework – you have to add that to the project manually by copying the PanicARLib.framework file to the same folder the Xcode project is in.**
