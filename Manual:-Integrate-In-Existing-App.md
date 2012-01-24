@@ -78,7 +78,7 @@ That's done by giving any implementation file which uses objects defined in Pani
 
 We need to update the XIB-Files and change the UIViews that Xcode automatically setup in them to PARViews.
 
-![Step 4](http://docs.dopanic.com/tutorials/step4c.png)
+![Step 4](http://docs.dopanic.com/tutorials/step5.png)
 
-Just enter ´PARView´ as a Class for the View.
+Just enter `PARView` as a Class for the View.
 Do this for the iPad and iPhone versions of the XIB.
