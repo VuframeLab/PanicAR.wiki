@@ -59,7 +59,7 @@ Check the [Changelog file](http://www.github.com/doPanic/PanicAR/blob/beta/Chang
 
 step-by-step guide for new users
 
-## [Integrate in Existing App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-In-Existing-App)
+## [Integrate in any App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-In-Any-App)
 
 ## [Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)
 
@@ -103,9 +103,11 @@ Available at: [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar
 
 ---
 
-# Commercial License
+# Licensing
 
-Visit our Product Page to purchase a license: [www.dopanic.com/ar](http://www.dopanic.com/ar)
+Visit our Product Page to purchase a commercial license: [www.dopanic.com/ar](http://www.dopanic.com/ar)
+
+[Contact Us](mailto:support@dopanic.com) if you want to receive a non-commercial license for use in non-profit or academic use.
 
 ---
 
