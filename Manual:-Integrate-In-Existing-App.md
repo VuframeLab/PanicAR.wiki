@@ -1,4 +1,4 @@
-This is a short guide aimed at helping you to integrate the PanicAR Framework in a new App. 
+This is a short guide aimed at helping you to include the PanicAR Framework in an new App. 
 
 ## Prerequisites
 
@@ -105,6 +105,8 @@ We do this in the `viewDidLoad`method of the ViewController:
 
 ## Were Done!
 
+If you timed it we should hit the finish line in under an hour. Not bad, ay?
+
 ![Step 8](http://docs.dopanic.com/tutorials/step8.png)
 
 ## Next Steps
@@ -113,5 +115,3 @@ We do this in the `viewDidLoad`method of the ViewController:
 * Add `[PARController deviceSupportsAR:YES]` to the AppDelegate somewhere before loading the ViewController to check if the Device the App is running on supports Augmented Realtiy.
 * Implement the ARControllerDelegate protocol in ViewController and set ViewController to be the PARControllers delegate.
 * Use the ARControllerDelegate methods to add touch interaction to markers.
-
-If you timed it we should hit the finish line in under an hour. Not bad, ay?
