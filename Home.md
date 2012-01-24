@@ -41,10 +41,9 @@ Visit our Product Page to get more Information: [www.dopanic.com/ar](http://www.
 1. Download or checkout the lastest revision of the Framework and Demo Project (i.e. this repository)
 2. Open the Demo Project in XCode and build the Demo directly to your Device
 3. Should you have any trouble with 2., then checkout the Requirements and the Manual
-4. Read about the Limitations of the Demo Framework in [[Framework Versions & Demo Limitations]]
-5. Check in with the **Best Practices** section and the [Issue Tracker](http://github.com/doPanic/PanicAR/issues)
+4. Read about the Limitations of the Demo Framework in **Framework Versions & Demo Limitations** (below)
+5. Check in with the **Best Practices** (below) section and the [Issue Tracker](http://github.com/doPanic/PanicAR/issues)
 6. [Purchase a License](http://dopanic.com/ar/)
-
 
 ---
 
@@ -64,7 +63,27 @@ step-by-step guide for new users
 
 ## [Integrate in existing App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)
 
+---
 
+# Framework Versions and Demo Limitations
+
+## Demo Limitations
+
+* displays a watermark in the AR View
+* adds watermarks to all objects loaded from PARPoiLabelTemplate
+
+## Framework Versions
+
+* **Debug Version**
+ * has extensive debug output
+ * has a console view which can be displayed in your app
+ * supports modification of PARController.capabilities to simulate older hardware and iOS
+ * for development purposes ONLY! (do not release an App using the Debug Version)
+
+* **Release Version**
+ * highly optimized
+ * no debug output – only essential logging
+ * for production purposes
 
 ---
 
