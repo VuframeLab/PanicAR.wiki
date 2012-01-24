@@ -32,6 +32,7 @@ Visit our Product Page to get more Information: [www.dopanic.com/ar](http://www.
 
 * Minimum: iOS 4.0, Recommended: iOS 5.0
 * Devices: iPhone 3Gs, iPhone 4, iPhone 4Gs, iPad (no camera feed), iPad 2
+* Software: Xcode 4.2 (recommended)
 
 ---
 
@@ -59,7 +60,10 @@ Check the [Changelog file](empty) in the repository.
 
 step-by-step guide for new users
 
-## [[Integrate in existing App]] 
+## [Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-In-Existing-App)
+
+## [Integrate in existing App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)
+
 
 
 ---
