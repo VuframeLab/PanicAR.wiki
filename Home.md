@@ -59,9 +59,10 @@ Check the [Changelog file](empty) in the repository.
 
 step-by-step guide for new users
 
-## [Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-In-Existing-App)
+## [Integrate in Existing App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-In-Existing-App)
 
-## [Integrate in existing App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)
+## [Integrate in Existing App
+Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)
 
 ---
 
