@@ -6,7 +6,7 @@ This is a sub-class of PARViewController and handles all AR-related tasks includ
 
 The `loadView` and `viewDidLoad` methods handle the setup of the PARController (which is an automatically created singleton – you can retrieve it with `[PARController sharedARController]`).
 
-The setup uses `deviceSupportsAR` to retrieve the device capabilities and check if they support Augmented Reality functionality. An `UIAlertView` is displayed should there be any incompatibilities with the device capabilities.
+The setup uses `deviceSupportsAR` to retrieve the device capabilities and check if they support Augmented Reality functionality. An `UIAlertView` is displayed should there be any incompatibilities with the device capabilities. The messages displayed by the `UIAlertView` are completely localizable (based on `NSLocalizedString`).
 
 The `createARPoiObjects` method creates a number of test POIs based on the `DefaultPoiLabel.xib` template file.
 
