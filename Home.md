@@ -59,7 +59,7 @@ Check the [Changelog file](http://www.github.com/doPanic/PanicAR/blob/beta/Chang
 
 step-by-step guide for new users
 
-## [Integrate in any App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-In-Any-App)
+## [Integrate in any App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-in-any-App)
 
 ## [Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)
 
