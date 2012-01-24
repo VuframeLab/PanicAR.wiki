@@ -10,6 +10,10 @@ The setup uses `deviceSupportsAR` to retrieve the device capabilities and check 
 
 The `createARPoiObjects` method creates a number of test POIs based on the `DefaultPoiLabel.xib` template file.
 
+## ConfigViewController
+
+This view wraps an MKMapView which – on becoming visible - adds all AR objects from `[[PARController sharedARController] arObjects]` as annotations to the MapView.
+
 ## Build Targets
 
 * Debug Target
