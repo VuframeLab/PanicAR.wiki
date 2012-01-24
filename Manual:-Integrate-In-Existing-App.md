@@ -78,7 +78,21 @@ That's done by giving any implementation file which uses objects defined in Pani
 
 We need to update the XIB-Files and change the UIViews that Xcode automatically setup in them to PARViews.
 
-![Step 4](http://docs.dopanic.com/tutorials/step5.png)
+![Step 5](http://docs.dopanic.com/tutorials/step5.png)
 
 Just enter `PARView` as a Class for the View.
 Do this for the iPad and iPhone versions of the XIB.
+
+## 6. Add Linker Flags
+
+At this point the App will build without errors but will throw a bunch of `unrecognized selector sent to instance` errors (followed by crashs of the App) as soon as you run it.
+
+To fix that, you have to add the `-ObjC` flag to the `Other Linker Flags` of the Target (and/or the Project).
+Select the Target's (or the Project's) Build Settings to do so.
+
+![Step 6](http://docs.dopanic.com/tutorials/step6.png)
+ 
+
+## Were Done!
+
+If you timed it we should hit the finish line in under an hour. Not bad, ay?
