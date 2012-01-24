@@ -103,8 +103,12 @@ You are not allowed to submit any Apps to the App Store without obtaining an val
 
 ---
 
-# [[Troubleshooting]]
+# Troubleshooting
 
 Help with day-to-day questions or problems; workarounds, bug-fixes and FYIs;
+
+## [Current Revision](https://github.com/doPanic/PanicAR/wiki/Troubleshooting)
+
+[Old Revision](https://github.com/doPanic/PanicAR/wiki/Troubleshooting-(Old-Revision))
 
 ---
