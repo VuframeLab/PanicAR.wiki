@@ -18,10 +18,12 @@ The App is called NewPanicARApp – the Xcode Project is open. Now drag and drop
 ## 2. Adding Required Frameworks / Dependencies
 
 Add the following frameworks:
+
 * CoreLocation
-* OpenGLES
-* QuartzCore
-* MobileCoreServices
+* CoreMotion
+* AVFoundation
+
+![Step 1](http://docs.dopanic.com/tutorials/step2a.png)
 
 Make sure the UIKit, Foundation and CoreGraphics Frameworks are also added to the Project.
 
