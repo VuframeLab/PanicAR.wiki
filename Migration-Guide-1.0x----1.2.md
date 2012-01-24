@@ -9,6 +9,6 @@ This guide is intended to illustrate the most important API changes when upgradi
 * UIKit-based AR points of interest
 * AVFoundation for Camera Feed
 
-## What Changed
+## What Changed?
 
 ## How to get old behavior?
