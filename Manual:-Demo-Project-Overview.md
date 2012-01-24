@@ -16,6 +16,8 @@ This view wraps an MKMapView which – on becoming visible - adds all AR objects
 
 ## Build Targets
 
-**Debug Target** The Debug Target uses the **Debug Version** of the Framework and adds the Console to the UI of the demo App.
+**Debug Target**
+The Debug Target uses the **Debug Version** of the Framework and adds the Console to the UI of the demo App.
 
-**Release Target** The Release Target uses the **Release Version** of the Framework and removes the Console from the UI of the demo App.
+**Release Target**
+The Release Target uses the **Release Version** of the Framework and removes the Console from the UI of the demo App.
