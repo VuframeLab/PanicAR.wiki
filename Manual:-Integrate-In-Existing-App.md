@@ -1,9 +1,23 @@
-### Adding the PanicAR Framework
-Drag and Drop the PanicARLib.framework from Finder to XCode (you may add it anywhere, but adding it to the Frameworks-Group is recommended).
+This is a short guide aimed at helping you to integrate the PanicAR Framework in a new App. 
 
-### Required Frameworks
+## Prerequisites
+
+* PanicARLib.framework
+* AR Assets folder
+
+For the purpose of this tutorial we create a simple new App based on the Single-View App Template that comes with Xcode.
+
+![Step 1](http://docs.dopanic.com/tutorials/step1a.png)
+
+## 1. Adding the PanicAR Framework
+
+The App is called NewPanicARApp – the Xcode Project is open. Now drag and drop the PanicARLib.framework from Finder to XCode (you may add it anywhere, but adding it to the Frameworks-Group is recommended).
+
+![Step 1](http://docs.dopanic.com/tutorials/step1b.png)
+
+## 2. Adding Required Frameworks / Dependencies
+
 Add the following frameworks:
-
 * CoreLocation
 * OpenGLES
 * QuartzCore
