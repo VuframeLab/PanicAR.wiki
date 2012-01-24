@@ -55,15 +55,11 @@ We do this in ViewController.h:
 
 **IMPORTANT** If you try to build the App now, you get the following error (or along similar lines):
 
-`Undefined symbols for architecture i386:`
-
-`  "___gxx_personality_v0", referenced from:`
-
-`      Dwarf Exception Unwind Info (__eh_frame) in PanicARLib(PARController.o)`
-
-`ld: symbol(s) not found for architecture i386`
-
-`clang: error: linker command failed with exit code 1 (use -v to see invocation)`
+    Undefined symbols for architecture i386:
+      "___gxx_personality_v0", referenced from:
+          Dwarf Exception Unwind Info (__eh_frame) in PanicARLib(PARController.o)
+    ld: symbol(s) not found for architecture i386
+    clang: error: linker command failed with exit code 1 (use -v to see invocation)
 
 ![Step 4](http://docs.dopanic.com/tutorials/step4b.png)
 
@@ -105,7 +101,7 @@ We do this in the `viewDidLoad`method of the ViewController:
 
 ## Were Done!
 
-If you timed it we should hit the finish line in under an hour. Not bad, ay?
+If you timed it we should hit the finish line in under an hour. Not bad, ey?
 
 ![Step 8](http://docs.dopanic.com/tutorials/step8.png)
 
