@@ -56,9 +56,13 @@ We do this in ViewController.h:
 **IMPORTANT** If you try to build the App now, you get the following error (or along similar lines):
 
 `Undefined symbols for architecture i386:`
+
 `  "___gxx_personality_v0", referenced from:`
+
 `      Dwarf Exception Unwind Info (__eh_frame) in PanicARLib(PARController.o)`
+
 `ld: symbol(s) not found for architecture i386`
+
 `clang: error: linker command failed with exit code 1 (use -v to see invocation)`
 
 ![Step 4](http://docs.dopanic.com/tutorials/step4b.png)
@@ -66,5 +70,8 @@ We do this in ViewController.h:
 This is caused by the parts of the Framework which are written in native C code.
 In order for those parts to be linked correctly, we need to tell the compiler that our source files contain mixed-language source code.
 
+That's done by giving any implementation file which uses objects defined in PanicARLib an **.mm** extension.
+
+![Step 4](http://docs.dopanic.com/tutorials/step4c.png)
 
 
