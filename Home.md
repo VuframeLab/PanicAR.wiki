@@ -68,9 +68,9 @@ step-by-step guide for new users
 
 get tips on how to tackle common yet tricky coding situations
 
-## [[Current Revision Best Practices]]
+## [Best Practices](http://www.github.com/doPanic/PanicAR/wiki/Best-Practices)
 
-[Old Revision](http://github.com/doPanic/PanicAR/wiki/Old-Revision-Best-Practices)
+[Old Revision](http://www.github.com/doPanic/PanicAR/wiki/Best-Practices---Old-Revision)
 
 ---
 
@@ -107,8 +107,8 @@ You are not allowed to submit any Apps to the App Store without obtaining an val
 
 Help with day-to-day questions or problems; workarounds, bug-fixes and FYIs;
 
-## [Current Revision](https://github.com/doPanic/PanicAR/wiki/Troubleshooting)
+## [Current Revision](http://www.github.com/doPanic/PanicAR/wiki/Troubleshooting)
 
-[Old Revision](https://github.com/doPanic/PanicAR/wiki/Troubleshooting-(Old-Revision))
+[Old Revision](http://www.github.com/doPanic/PanicAR/wiki/Troubleshooting---Old-Revision)
 
 ---
