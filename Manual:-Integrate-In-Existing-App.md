@@ -91,7 +91,15 @@ To fix that, you have to add the `-ObjC` flag to the `Other Linker Flags` of the
 Select the Target's (or the Project's) Build Settings to do so.
 
 ![Step 6](http://docs.dopanic.com/tutorials/step6.png)
- 
+
+## 7. Add a Label at a POI
+
+We do this in the `viewDidLoad`method of the ViewController:
+
+	// create a label for London
+    CLLocation* londonLocation = [[[CLLocation alloc] initWithLatitude:51.500141 longitude:-0.126257] autorelease];
+	PARPoiLabel* londonLabel = [[[PARPoiLabel alloc] initWithTitle:@"London" theDescription:@"United Kingdom" atLocation:londonLocation] autorelease];
+    [[PARController sharedARController] addObject:londonLabel];
 
 ## Were Done!
 
