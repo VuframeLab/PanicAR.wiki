@@ -66,7 +66,7 @@ step-by-step guide for new users
 
 get tips on how to tackle common yet tricky coding situations
 
-## [[Current Revision]]
+## [[Current Revision Best Practices]]
 
 [Old Revision](http://github.com/doPanic/PanicAR/wiki/Old-Revision-Best-Practices)
 
