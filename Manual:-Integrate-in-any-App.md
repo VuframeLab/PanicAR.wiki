@@ -1,4 +1,4 @@
-This is a short guide aimed at helping you to include the PanicAR Framework in an new App. 
+This is a short guide aimed at helping you to include the PanicAR Framework in a new App (or in your existing one). 
 
 ## Prerequisites
 
