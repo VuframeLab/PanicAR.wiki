@@ -61,8 +61,7 @@ step-by-step guide for new users
 
 ## [Integrate in Existing App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-In-Existing-App)
 
-## [Integrate in Existing App
-Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)
+## [Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)
 
 ---
 
