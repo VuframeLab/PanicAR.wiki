@@ -113,8 +113,11 @@ If you timed it we should hit the finish line in under an hour. Not bad, ey?
 * Implement the ARControllerDelegate protocol in ViewController and set ViewController to be the PARControllers delegate.
 * Use the ARControllerDelegate methods to add touch interaction to markers.
 
-
-# Download
+ 
+---
+ 
+ 
+## Download
 
 Download the example project here:
 [Download Example Project](http://docs.dopanic.com/tutorials/NewPanicARApp_2012-01-24.zip)
