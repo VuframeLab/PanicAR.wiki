@@ -111,6 +111,7 @@ If you timed it we should hit the finish line in under an hour. Not bad, ay?
 
 ## Next Steps
 
+* Add the **ARController.strings* file to the default localization of your project (it includes all the strings the ARController needs).
 * Edit DefaultPoiLabel.xib to change the look of the POI label.
 * Add `[PARController deviceSupportsAR:YES]` to the AppDelegate somewhere before loading the ViewController to check if the Device the App is running on supports Augmented Realtiy.
 * Implement the ARControllerDelegate protocol in ViewController and set ViewController to be the PARControllers delegate.
