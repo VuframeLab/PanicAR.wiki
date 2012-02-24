@@ -98,6 +98,10 @@ Limitations:
  * no debug output – only essential logging
  * for production purposes
 
+**Using the Release Version**
+
+The Release Version is included in the Demo Project in a secondary build target, which points to the Release-Framework folder rather than the Debug-Framework folder.
+
 ---
 
 # Best Practices
