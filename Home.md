@@ -67,20 +67,31 @@ step-by-step guide for new users
 
 # Framework Versions and Demo Limitations
 
-## Demo Limitations
+## Demo Limitations & API Key
+
+The PanicAR Framework requires an API-key to unlock all functionality. As long as **no valid API key** is provided during initialization, the demo version will display watermarks in the AR view and on POI Labels.
+You are not allowed to submit any Apps to the App Store without obtaining an valid API key before hand.
+
+Limitations:
 
 * displays a watermark in the AR View
 * adds watermarks to all objects loaded from PARPoiLabelTemplate
 
+---
+
 ## Framework Versions
 
-* **Debug Version**
+**Debug Version**
+This public repository contains a fully-functional copy of the **DEVELOPMENT BUILD** of the PanicAR Framework. The development build includes debug functionality and is not for use in production apps and for release on the App Store (see below).
+
  * has extensive debug output
  * has a console view which can be displayed in your app
  * supports modification of PARController.capabilities to simulate older hardware and iOS
  * for development purposes ONLY! (do not release an App using the Debug Version)
 
-* **Release Version**
+**Release Version**
+The **RELEASE BUILD** of the framework is also included in the repository. The release build is highly optimized for production use and does not contain any debug functionality (whereas the development build does).
+
  * highly optimized
  * no debug output – only essential logging
  * for production purposes
@@ -108,23 +119,6 @@ Available at: [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar
 Visit our Product Page to purchase a commercial license: [www.dopanic.com/ar](http://www.dopanic.com/ar)
 
 [Contact Us](mailto:support@dopanic.com) if you want to receive a non-commercial license for use in non-profit or academic use.
-
----
-
-# Framework Versions
-
-## Development Build
-
-This public repository contains a fully-functional copy of the **DEVELOPMENT BUILD** of the PanicAR Framework. The development build includes debug functionality and is not for use in production apps and for release on the App Store (see below).
-
-## Release Build
-
-The **RELEASE BUILD** of the framework is also included in the repository. The release build is highly optimized for production use and does not contain any debug functionality (whereas the development build does).
-
-## Demo Mode & API Key
-
-The PanicAR Framework requires an API-key to unlock all functionality. As long as **no valid API key** is provided during initialization, the demo version will display watermarks in the AR view and on POI Labels.
-You are not allowed to submit any Apps to the App Store without obtaining an valid API key before hand.
 
 ---
 
