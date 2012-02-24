@@ -82,7 +82,8 @@ Limitations:
 ## Framework Versions
 
 **Debug Version**
-This public repository contains a fully-functional copy of the **DEVELOPMENT BUILD** of the PanicAR Framework. The development build includes debug functionality and is not for use in production apps and for release on the App Store (see below).
+
+ This public repository contains a fully-functional copy of the **Debug Version** of the PanicAR Framework. The development build includes debug functionality and is not for use in production apps and for release on the App Store (see below).
 
  * has extensive debug output
  * has a console view which can be displayed in your app
@@ -90,7 +91,8 @@ This public repository contains a fully-functional copy of the **DEVELOPMENT BUI
  * for development purposes ONLY! (do not release an App using the Debug Version)
 
 **Release Version**
-The **RELEASE BUILD** of the framework is also included in the repository. The release build is highly optimized for production use and does not contain any debug functionality (whereas the development build does).
+
+ The **Release Version** of the framework is also included in the repository. The release build is highly optimized for  production use and does not contain any debug functionality (whereas the development build does).
 
  * highly optimized
  * no debug output – only essential logging
