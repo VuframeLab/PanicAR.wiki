@@ -57,12 +57,9 @@ Check the [Changelog file](http://www.github.com/doPanic/PanicAR/blob/beta/Chang
 
 # Manual
 
-**[Integrate in any App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-in-any-App)**
+**[Integrate in any App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-in-any-App)**: step-by-step guide for new users
 
-step-by-step guide for new users
-
-
-**[Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)**
+**[Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)**: short overview on how the demo project is setup
 
 ---
 
