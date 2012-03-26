@@ -106,9 +106,7 @@ The Release Version is included in the Demo Project in a secondary build target,
 
 # Best Practices
 
-get tips on how to tackle common yet tricky coding situations
-
-## [Best Practices](http://www.github.com/doPanic/PanicAR/wiki/Best-Practices)
+get tips on how to tackle common yet tricky coding situations: **[Best Practices](http://www.github.com/doPanic/PanicAR/wiki/Best-Practices)**
 
 [Old Revision](http://www.github.com/doPanic/PanicAR/wiki/Best-Practices---Old-Revision)
 
