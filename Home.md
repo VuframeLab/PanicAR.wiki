@@ -57,11 +57,12 @@ Check the [Changelog file](http://www.github.com/doPanic/PanicAR/blob/beta/Chang
 
 # Manual
 
+**[Integrate in any App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-in-any-App)**
+
 step-by-step guide for new users
 
-## [Integrate in any App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-in-any-App)
 
-## [Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)
+**[Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)**
 
 ---
 
@@ -128,9 +129,7 @@ Visit our Product Page to purchase a commercial license: [www.dopanic.com/ar](ht
 
 # Troubleshooting
 
-Help with day-to-day questions or problems; workarounds, bug-fixes and FYIs;
-
-## [Current Revision](http://www.github.com/doPanic/PanicAR/wiki/Troubleshooting)
+Help with day-to-day questions or problems; workarounds, bug-fixes and FYIs: **[Current Revision](http://www.github.com/doPanic/PanicAR/wiki/Troubleshooting)**
 
 [Old Revision](http://www.github.com/doPanic/PanicAR/wiki/Troubleshooting---Old-Revision)
 
