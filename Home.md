@@ -112,7 +112,9 @@ get tips on how to tackle common yet tricky coding situations: **[Best Practices
 
 # API Reference
 
-Available at: [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar/)
+Available at: [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar-120/)
+
+Legacy Documentation (v1.05): [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar-105/)
 
 ---
 
