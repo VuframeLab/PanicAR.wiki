@@ -2,6 +2,11 @@
 
 ## News
 
+**April 4th, 2012** v1.5.1 released:
+Minor bug-fix update for v1.0x fork of PanicAR.
+- fix: status bar disappears
+- fix: loading view does not disappear on iOS 5.x
+
 **January 20th, 2012** v1.20 beta-access:
 Major update including iPad support, tracking improvements and shift from OpenGL to UIKit. Check the Migration Guide to learn how to upgrade an App which previously used an older revision of PanicAR.
 
