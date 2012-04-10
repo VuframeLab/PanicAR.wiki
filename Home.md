@@ -80,6 +80,10 @@ Limitations:
 * displays a watermark in the AR View
 * adds watermarks to all objects loaded from PARPoiLabelTemplate
 
+**API KEY**
+
+A API Key is tied to one specific BundleID (e.g. com.company.myapp) and will only work with apps that use exactly that BundleID. We happily provide you with different API Keys for testing purposes once you purchased your first license.
+
 ---
 
 ## Framework Versions
