@@ -63,3 +63,7 @@ File Export Guidelines:
 - use the OBJ files included in the Framework repository for reference
  - import the files into your 3D package and check if they are imported correctly and how the object in the file is setup
  - export the file from your 3D package to a new file and compare the text source of both files for clues where your 3D package might export differently
+
+### 8. Invalid API Key
+
+Make sure you use the SAME BundleID as you sent us to create the API Key for you.
