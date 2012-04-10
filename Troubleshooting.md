@@ -6,9 +6,14 @@ This comprehensive database of known pitfalls will help you get your App up and 
 
 ## Compiling and Code Issues
 
+## Other Issues
+
+### 8. Invalid API Key
+
+Make sure you use the SAME BundleID as you sent us to create the API Key for you.
+
 
 ---
 
 **[Old Revision Issues (PanicAR v1.0x)](https://github.com/doPanic/PanicAR/wiki/Troubleshooting---Old-Revision)**
-
 
