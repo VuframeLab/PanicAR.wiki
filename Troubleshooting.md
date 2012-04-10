@@ -8,7 +8,7 @@ This comprehensive database of known pitfalls will help you get your App up and 
 
 ## Other Issues
 
-### 8. Invalid API Key
+### Invalid API Key
 
 Make sure you use the SAME BundleID as you sent us to create the API Key for you.
 
