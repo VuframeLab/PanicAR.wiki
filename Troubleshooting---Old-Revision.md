@@ -67,3 +67,7 @@ File Export Guidelines:
 ### 8. Invalid API Key
 
 Make sure you use the SAME BundleID as you sent us to create the API Key for you.
+
+### 9. Marker does only appear as white surface
+
+Most likely to occur after editing the Marker Template. The Template's dimensions (main view) need to be a power of 2, e.g. 128x256, 256x512, 256x256, 512x512 (up to 1024x1024 – exceeding this is not recommended). Make sure your width and height are a power of 2 and the template will be rendered correctly again.
