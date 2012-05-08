@@ -2,7 +2,9 @@ This is a short guide aimed at helping you to include the PanicAR Framework in a
 
 ## Prerequisites
 
-* PanicARLib.framework
+*this guide will not work for the older v1.05 version of PanicAR. The steps are largely the same, but you need to add a couple more frameworks, for example the OpenGL framework.*
+
+* PanicARLib.framework (v1.20 version)
 * AR Assets folder
 
 For the purpose of this tutorial we create a simple new App based on the Single-View App Template that comes with Xcode.
