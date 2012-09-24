@@ -135,6 +135,8 @@ get tips on how to tackle common yet tricky coding situations: **[Best Practices
 
 Available at: [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar/)
 
+Or add this Feed to Xcode: [https://github.com/doPanic/PanicAR/blob/master/Documentation/com.dopanic.PanicARKit.atom](https://github.com/doPanic/PanicAR/blob/master/Documentation/com.dopanic.PanicARKit.atom)
+
 Legacy Documentation (v1.2x): [http://docs.dopanic.com/panicar-120/](http://docs.dopanic.com/panicar-120/)
 Legacy Documentation (v1.0x): [http://docs.dopanic.com/panicar-105/](http://docs.dopanic.com/panicar-105/)
 
