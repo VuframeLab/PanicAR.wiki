@@ -47,9 +47,9 @@ Visit our Product Page to get more Information: [www.dopanic.com/ar](http://www.
 
 # Requirements
 
-* Minimum: iOS 4.0, Recommended: iOS 5.0
-* Devices: iPhone 3Gs, iPhone 4, iPhone 4Gs, iPad (no camera feed), iPad 2
-* Software: Xcode 4.2 (recommended)
+* Minimum OS: iOS 5.0
+* Devices: iPhone 4, iPhone 4s, iPhone 5, iPad 2, iPad 3
+* Software: Xcode 4.5 (recommended)
 
 ---
 
@@ -67,8 +67,6 @@ Visit our Product Page to get more Information: [www.dopanic.com/ar](http://www.
 # Changelog
 
 Check the [Changelog file](http://www.github.com/doPanic/PanicAR/blob/beta/Changelog.md) in the repository.
- 
-_Legacy Document: [Migration Guide](https://github.com/doPanic/PanicAR/wiki/Migration-Guide-1.0x----1.2)_
 
 ---
 
@@ -133,8 +131,9 @@ get tips on how to tackle common yet tricky coding situations: **[Best Practices
 
 # API Reference
 
-Available at: [http://docs.dopanic.com/panicar-120/](http://docs.dopanic.com/panicar-120/)
+Available at: [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar/)
 
+Legacy Documentation (v1.2x): [http://docs.dopanic.com/panicar-120/](http://docs.dopanic.com/panicar-120/)
 Legacy Documentation (v1.0x): [http://docs.dopanic.com/panicar-105/](http://docs.dopanic.com/panicar-105/)
 
 ---
