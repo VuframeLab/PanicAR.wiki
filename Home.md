@@ -12,7 +12,7 @@
 - accuracy and stability fixes
 - UI improvements: radar view improvements, new notificationView (e.g. "Location Services Denied")
 - handling for changes in authorization status for location services
-- **Important** see 1.2x and 2.x Upgrade Guide to migrate projects using older versions of PanicAR
+- **Important** see [Changelog](https://github.com/doPanic/PanicAR/blob/master/Changelog.md) to migrate projects using older versions of PanicAR
 
 **April 4th, 2012** v1.5.1 released:
 Minor bug-fix update for v1.0x fork of PanicAR.
