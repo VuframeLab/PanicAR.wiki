@@ -73,7 +73,8 @@ Check the [Changelog file](http://www.github.com/doPanic/PanicAR/blob/beta/Chang
 # Manual
 
 **[Integrate in any App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-in-any-App-2.00)**: step-by-step guide for new users
-[pre 2.00 version](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-in-any-App)
+
+_pre 2.00 version of this tutorial is available [here](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-in-any-App)_
 
 **[Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)**: short overview on how the demo project is setup
 
