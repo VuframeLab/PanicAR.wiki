@@ -80,6 +80,18 @@ _pre 2.00 version of this tutorial is available [here](http://www.github.com/doP
 
 ---
 
+# API Reference
+
+Available at: [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar/)
+
+Or add this Feed to Xcode: [http://docs.dopanic.com/com.dopanic.PanicARKit.atom](http://docs.dopanic.com/com.dopanic.PanicARKit.atom)
+
+Legacy Documentation (v1.2x): [http://docs.dopanic.com/panicar-120/](http://docs.dopanic.com/panicar-120/)
+
+Legacy Documentation (v1.0x): [http://docs.dopanic.com/panicar-105/](http://docs.dopanic.com/panicar-105/)
+
+---
+
 # Framework Versions and Demo Limitations
 
 ## Demo Limitations & API Key
@@ -128,18 +140,6 @@ The Release Version is included in the Demo Project in a secondary build target,
 get tips on how to tackle common yet tricky coding situations: **[Best Practices](http://www.github.com/doPanic/PanicAR/wiki/Best-Practices)**
 
 [Old Revision](http://www.github.com/doPanic/PanicAR/wiki/Best-Practices---Old-Revision)
-
----
-
-# API Reference
-
-Available at: [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar/)
-
-Or add this Feed to Xcode: [https://github.com/doPanic/PanicAR/blob/master/Documentation/com.dopanic.PanicARKit.atom](https://github.com/doPanic/PanicAR/blob/master/Documentation/com.dopanic.PanicARKit.atom)
-
-Legacy Documentation (v1.2x): [http://docs.dopanic.com/panicar-120/](http://docs.dopanic.com/panicar-120/)
-
-Legacy Documentation (v1.0x): [http://docs.dopanic.com/panicar-105/](http://docs.dopanic.com/panicar-105/)
 
 ---
 
