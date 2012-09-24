@@ -2,6 +2,18 @@
 
 ## News
 
+**September 24th, 2012** v2.00 released:
+- Framework is now called PanicARKit
+- iOS 6 support and pre-iOS 5 deprecation
+- **armv7s compatible**
+- supported devices now are: iPhone 4, iPhone 4s, iPhone 5, iPad 2, iPad 3 (new iPad)
+- supported iOS versions now are: 5.0 and later
+- supports all orientations and dynamic changes with and without orientation lock
+- accuracy and stability fixes
+- UI improvements: radar view improvements, new notificationView (e.g. "Location Services Denied")
+- handling for changes in authorization status for location services
+- **Important** see 1.2x and 2.x Upgrade Guide to migrate projects using older versions of PanicAR
+
 **April 4th, 2012** v1.5.1 released:
 Minor bug-fix update for v1.0x fork of PanicAR.
 - fix: status bar disappears
