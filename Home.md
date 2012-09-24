@@ -67,8 +67,8 @@ Visit our Product Page to get more Information: [www.dopanic.com/ar](http://www.
 # Changelog
 
 Check the [Changelog file](http://www.github.com/doPanic/PanicAR/blob/beta/Changelog.md) in the repository.
-
-**Note: v1.2 was a major update with significant API changes, there is a detailed migration guide available here: [Migration Guide](https://github.com/doPanic/PanicAR/wiki/Migration-Guide-1.0x----1.2)**
+ 
+_Legacy Document: [Migration Guide](https://github.com/doPanic/PanicAR/wiki/Migration-Guide-1.0x----1.2)_
 
 ---
 
