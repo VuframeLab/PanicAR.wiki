@@ -2,6 +2,11 @@
 
 ## News
 
+**March 4th, 2013** v2.10 released:
+- Demo project now includes more sub-sections to show off specific features PanicAR is capable of
+- support for additional devices
+- bug fixes (see [Changelog](https://github.com/doPanic/PanicAR/blob/master/Changelog.md))
+
 **September 24th, 2012** v2.00 released:
 - Framework is now called PanicARKit
 - iOS 6 support and pre-iOS 5 deprecation
