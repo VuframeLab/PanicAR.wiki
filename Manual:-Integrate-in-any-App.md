@@ -101,7 +101,7 @@ We do this in the `viewDidLoad`method of the ViewController:
 
 ![Step 7](http://docs.dopanic.com/tutorials/step7.png)
 
-## Were Done!
+## We're Done!
 
 If you timed it we should hit the finish line in under an hour. Not bad, ey?
 
