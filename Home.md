@@ -65,7 +65,7 @@ Visit our Product Page to get more Information: [www.dopanic.com/ar](http://www.
 3. Should you have any trouble with 2., then checkout the Requirements and the Manual
 4. Read about the Limitations of the Demo Framework in **Framework Versions & Demo Limitations** (below)
 5. Check in with the **Best Practices** (below) section and the [Issue Tracker](http://github.com/doPanic/PanicAR/issues)
-6. [Purchase a License](http://dopanic.com/ar/)
+6. [Purchase a License](http://dopanic.com/ar)
 
 ---
 
