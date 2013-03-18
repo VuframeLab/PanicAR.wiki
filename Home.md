@@ -1,6 +1,10 @@
 # PanicAR Framework
 
 ## News
+**March 18th, 2013** New Version of Demo project in Beta-Branch:
+- Examples for 2D POIs (with and without Images)
+- Examples for 2D POIs with altitude
+- Immersive OpenGL Panorama with touch- and gyro-controls.
 
 **March 4th, 2013** v2.10 released:
 - Demo project now includes more sub-sections to show off specific features PanicAR is capable of
