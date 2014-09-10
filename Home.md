@@ -69,9 +69,9 @@ Visit our Product Page to get more Information: [www.dopanic.com/ar](http://www.
 
 # Requirements
 
-* Minimum OS: iOS 5.0
-* Devices: iPhone 4, iPhone 4s, iPhone 5, iPad 2, iPad 3
-* Software: Xcode 4.5 (recommended)
+* Minimum OS: iOS 7.0 and later
+* Devices: all LTE / 3G / 4G iPhones and iPads
+* Software: Xcode 5 and later
 
 ---
 
@@ -104,13 +104,9 @@ _pre 2.00 version of this tutorial is available [here](http://www.github.com/doP
 
 # API Reference
 
-Available at: [http://docs.dopanic.com/panicar/](http://docs.dopanic.com/panicar/)
+Available at: [http://panicar.dopanic.com/docs.html](http://panicar.dopanic.com/docs.html)
 
-Or add this Feed to Xcode: [http://docs.dopanic.com/com.dopanic.PanicARKit.atom](http://docs.dopanic.com/com.dopanic.PanicARKit.atom)
-
-Legacy Documentation (v1.2x): [http://docs.dopanic.com/panicar-120/](http://docs.dopanic.com/panicar-120/)
-
-Legacy Documentation (v1.0x): [http://docs.dopanic.com/panicar-105/](http://docs.dopanic.com/panicar-105/)
+Or add this Feed to Xcode: [http://panicar.dopanic.com/docs/com.dopanic.PanicARKit.atom](http://docs.dopanic.com/com.dopanic.PanicARKit.atom)
 
 ---
 
@@ -129,31 +125,6 @@ Limitations:
 **API KEY**
 
 A API Key is tied to one specific BundleID (e.g. com.company.myapp) and will only work with apps that use exactly that BundleID. We happily provide you with different API Keys for testing purposes once you purchased your first license.
-
----
-
-## Framework Versions
-
-**Debug Version**
-
- This public repository contains a fully-functional copy of the **Debug Version** of the PanicAR Framework. The development build includes debug functionality and is not for use in production apps and for release on the App Store (see below).
-
- * has extensive debug output
- * has a console view which can be displayed in your app
- * supports modification of PARController.capabilities to simulate older hardware and iOS
- * for development purposes ONLY! (do not release an App using the Debug Version)
-
-**Release Version**
-
- The **Release Version** of the framework is also included in the repository. The release build is highly optimized for  production use and does not contain any debug functionality (whereas the development build does).
-
- * highly optimized
- * no debug output – only essential logging
- * for production purposes
-
-**Using the Release Version**
-
-The Release Version is included in the Demo Project in a secondary build target, which points to the Release-Framework folder rather than the Debug-Framework folder.
 
 ---
 
