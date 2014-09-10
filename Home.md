@@ -1,6 +1,19 @@
 # PanicAR Framework
 
 ## News
+
+**September 10th, 2014** New Version of Framework on Beta-Branch:
+- addresses and fixes [#27](https://github.com/doPanic/PanicAR/issues/27)
+
+**September 4th, 2014** New Version of Framework on Beta-Branch:
+- bug fixes and updated README
+- full iOS 8 support (see README)
+
+**August 27th, 2014** First Beta Version of v2.2 with iOS 8 support.
+
+**January 27th, 2014** New Version of Framework on Beta-Branch:
+- bug fixes and iOS 7 support
+
 **March 18th, 2013** New Version of Demo project in Beta-Branch:
 - Examples for 2D POIs (with and without Images)
 - Examples for 2D POIs with altitude
