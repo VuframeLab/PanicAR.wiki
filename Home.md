@@ -96,8 +96,6 @@ Check the [Changelog file](http://www.github.com/doPanic/PanicAR/blob/beta/Chang
 
 **[Integrate in any App](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-in-any-App-2.00)**: step-by-step guide for new users
 
-_pre 2.00 version of this tutorial is available [here](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Integrate-in-any-App)_
-
 **[Demo Project](http://www.github.com/doPanic/PanicAR/wiki/Manual:-Demo-Project-Overview)**: short overview on how the demo project is setup
 
 ---
@@ -133,14 +131,6 @@ A API Key is tied to one specific BundleID (e.g. com.company.myapp) and will onl
 get tips on how to tackle common yet tricky coding situations: **[Best Practices](http://www.github.com/doPanic/PanicAR/wiki/Best-Practices)**
 
 [Old Revision](http://www.github.com/doPanic/PanicAR/wiki/Best-Practices---Old-Revision)
-
----
-
-# Licensing
-
-Visit our Product Page to purchase a commercial license: [www.dopanic.com/ar](http://www.dopanic.com/ar)
-
-[Contact Us](mailto:support@dopanic.com) if you want to receive a non-commercial license for use in non-profit or academic use.
 
 ---
 
