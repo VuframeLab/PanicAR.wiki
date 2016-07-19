@@ -1,5 +1,9 @@
 # PanicAR Framework
 
+## PanicAR has a new home: 
+
+https://github.com/Vuframe/PanicAR and http://panicar.vuframe.com
+
 ## News
 
 **July 19th, 2016** Version 3.0 of Framework on Beta-Branch: support for iOS 9, Xcode 7, new devices, ARM 64, etc.
