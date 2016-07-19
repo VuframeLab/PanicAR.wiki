@@ -1,8 +1,6 @@
 # PanicAR Framework
 
-## PanicAR has a new home: 
-
-https://github.com/Vuframe/PanicAR and http://panicar.vuframe.com
+**PanicAR has a new home:** https://github.com/Vuframe/PanicAR and http://panicar.vuframe.com
 
 ## News
 
